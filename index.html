@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<!--Titulo de la página-->
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1 id="titulo principal"> </h1>
+            <img src="imagenes/flores.jfif" alt="Nuestra Floreria">
+            <h1>Floreria Tec</h1>
+            <p>"Florece tu día con un toque de alegría."</p>
+        </div>
+    </header>
+
+
+<!--Menú de la página-->
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#catalogo"></a>Catalogo</li>
+                <li><a href="#horario"></a>Horario</li>
+                <li><a href="#contacto"></a>Contacto</li>
+                <li><a href="datos.xml" target="_blank" class="xml-link">Ver Catálogo XML</a></li>
+            </ul>
+        </div>
+    </nav>
+
+<!--Foto del local o negocio de la página-->
+    <main class="container">
+        <section id="intro" class="section-box">
+            <h2>Cada ramo cuenta una historia única. </h2>
+            <p>Nos especializamos en ofrecer flores frescas y de alta calidad, entregadas directamente para cualquier ocasión especial o simplemente para alegrar tu día.</p>
+            <img src="imagenes/floreria.jfif" alt="" width="300" class="responsive-img">
+        </section>
+
+<!--Horario de atención-->
+        <section id="horario" class="section-box">
+            <h2 class="section-title">⏰ Nuestro Horario</h2>
+            <p>Atencion a nuestra comunidad estudiantil</p>
+            <ul>
+                <li>Lunes a viernes *9:00 AM - 8:00 PM* </li>
+                <li>Sabados *9:00 AM - 3:00 PM*</li>
+                <li>Domingos *Cerrado* </li>
+            </ul>
+        </section>
+
+<!--Catalogo del local ramos, arreglos-->
+        <section id="catalogo" class="section-box layout-grid">
+            <h2 class="section-title"></h2>
+            
+            <div class="catalogo-col">
+                <h3>Ramos de flores</h3>
+                <ul>
+                    <li>Ramo de rosas</li>
+                    <li>Ramo de margaritas</li>
+                    <li>Ramo de peonias</li>
+                     <li>Ramo de lirios</li>
+                      <img src="imagenes/ramos.jpeg" alt="" width="300" class="responsive-img">
+                      <img src="imagenes/lirios.jfif" alt="" width="300" class="responsive-img">
+                </ul>
+            </div>
+
+            <div class="Catalogo-col">
+                <h3>Arreglos de flores</h3>
+                <ul>
+                    <li>Centros de mesa elegantes</li>
+                    <li>Arreglos minimalistas</li>
+                    <li>Arreglos de flores secas</li>
+                     <li>Terrarios florales</li>
+                      <img src="imagenes/terrarios.jfif" alt="" width="300" class="responsive-img">
+                <img src="imagenes/arreglos.jfif" alt="" width="300" class="responsive-img">
+                </ul>
+            </div>
+            
+
+<!--Tabla con Precios del Catalogo-->
+            <div class="full-width">
+                <h3>Precios</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ramos de rosas $250.00</th>
+                            <th>Arreglos  $300.00</th>
+                            <th>Bouquete de rosas  $500.00</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ramo de lirios  $250.00</td>
+                            <td>Terrarios florales  $450.00</td>
+                            <td>Arreglos minimalistas  $300.00</td>
+                        </tr>
+                        <tr class="promo-row">
+                            <td>Ramo de peonias  $250.00</td>
+                            <td>Centros de mesa elegantes  $300.00</td>
+                            <td>Ramo de margaritas  $250.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+<!--Mapa con la ubicación del negocio o local-->
+        <section id="ubicacion" class="section-box">
+            <h2>Ubicacion</h2>
+            <p>Floreria tec</p>
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3393.8476345330673!2d-106.42394532529455!3d31.72005683725077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86e75c12f26d4985%3A0x63c55da7f27cea2!2sTec%2C%20De%20Juarez!5e0!3m2!1ses-419!2smx!4v1763001888530!5m2!1ses-419!2smx"width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </section>
+<!--Formulario-->
+        <section id="contacto" class="section-box">
+            <h2 class="section-title">Contáctanos</h2>
+            <form id="contact-form" method="POST">
+                
+                <label for="Nombre">Nombre:</label>
+                <input type="text" id="Nombre" name="Nombre" required placeholder="">
+                
+                <label for="Correo electronico">Correo electronico:</label>
+                <input type="text" id="Correo electronico" name="Correo" required placeholder="">
+                
+                <label for="Asunto">Asunto:</label>
+                <select id="Asunto" name="Asunto" required>
+                    <option value="Seleciona un asunto">Seleciona un asunto</option>
+                    <option value="Devoluciones">Devoluciones de Pedidos</option>
+                    <option value="Atencion a cliente">Atencion al cliente</option>
+                    <option value="Recomendaciones">Recomendaciones en arreglos y ramos</option>
+                </select>
+                
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribe tu mensaje (Mínimo 10 caracteres)" pattern=".{10,}" title="El mensaje debe tener al menos 10 caracteres."></textarea>
+                
+                <button type="submit" class="submit-button">Enviar Mensaje</button>
+            </form>
+        </section>
+        <script>
+        // COMENTARIOS EN CÓDIGO: Función para manejar el envío y usar localStorage
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            // 1. Prevenir el envío normal del formulario (Evita la recarga/navegación)
+            event.preventDefault(); 
+            
+            // 2. Recolectar datos del formulario
+            const formData = {
+                nombre: document.getElementById('lucero').value,
+                correo: document.getElementById('olucero@gmail.com').value,
+                asunto: document.getElementById('atencion al cliente').value,
+                mensaje: document.getElementById('sugerencia para lo envios de arreglos').value,
+                fechaEnvio: new Date().toLocaleString()
+            };
+
+            // 3. Guardar los datos como una cadena JSON en localStorage
+            try {
+                // localStorage solo guarda cadenas, así que convertimos el objeto a JSON
+                localStorage.setItem('contactofloreria tec', JSON.stringify(formData));
+                
+                // 4. Mostrar una notificación al usuario y limpiar formulario
+                alert('¡Mensaje guardado localmente! (Datos almacenados en localStorage)');
+                this.reset(); // Limpia los campos del formulario
+                
+                console.log('Datos guardados en localStorage:', formData);
+
+            } catch (e) {
+                alert('Error al intentar guardar los datos localmente. El navegador no soporta o tiene lleno el Local Storage.');
+                console.error("Error de Local Storage:", e);
+            }
+        });
+    </script>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 floreria Tec. Un proyecto estudiantil. | <a href="aviso.html">Aviso de Privacidad</a></p>
+        </div>
+    </footer>
+</body>
+</html>
