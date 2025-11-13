@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo_productos>
+    <producto id="P001">
+        <nombre>Bouquete de rosas</nombre>
+        <tipo>ramos</tipo>
+        <precio moneda="MXN">350.00</precio>
+        <descripcion>El ramo cuidadosamente atado con un lazo elegante y presentado en un jarrón vibrante o envoltorio biodegradable, listo para ser regalado o para adornar tu hogar.</descripcion>
+    </producto>
+    <producto id="P002">
+        <nombre>Arreglos de temporada</nombre>
+        <tipo>flores de temporadas</tipo>
+        <precio moneda="MXN">400.00</precio>
+        <descripcion>ademas de flores, incorporamos elementos naturales como ramitas, piñas, o calabazas en otoño, y hojas verdes vibrantes en primavera, aportando un toque rústico y acogedor a cada arreglo.</descripcion>
+    </producto>
+    <producto id="P003">
+        <nombre>ramo de margaritas</nombre>
+        <tipo>ramos</tipo>
+        <precio moneda="MXN">250.00</precio>
+        <descripcion>se presenta en un jarrón rústico o envuelto con papel kraft, añadiendo un toque bohemio a la estética general.</descripcion>
+    </producto>
+</catalogo_productos>
